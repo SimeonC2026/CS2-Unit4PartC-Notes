@@ -11,7 +11,7 @@ public class Main {
       double[][] pointValues;
 
       // CREATE a 2D array, call constructor
-      experimentData = new int[10][3]; 10 rows, 3 cols
+      experimentData = new int[10][3]; //10 rows, 3 cols
 
       // INITIALIZE a 2D array (declare + create)
       String[][] seatingChart = new String[4][6];
@@ -33,6 +33,21 @@ public class Main {
       seatingChart[3][3] = "Kyanni";
       seatingChart[3][4] = "Danny";
       seatingChart[3][5] = "Matthew";
+
+      // Shortcut: INITIALIZER LISTS
+      // use double curly brackets to set values
+      // for a 2D array right away!
+      String[][] bingo = {
+                           {"!", "A", "11"} ,
+                           {"$", "<3", ":)"} ,
+                           {",", "20", "x"}
+                         };
+      // Look at new array
+      System.out.println(bingo); // no built-in toString
+      // have to use a loop or access individual items
+      System.out.println( bingo[0][0] );
+      System.out.println( bingo[1][1] ); //heart
+      System.out.println( bingo[1][2] ); //smiley
 
 
       
